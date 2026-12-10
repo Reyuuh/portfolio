@@ -849,12 +849,7 @@ img {
   flex-shrink: 0;
 }
 
-/* Scroll reveal */
-.reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
+
 
 .reveal.visible {
   opacity: 1;
@@ -957,10 +952,7 @@ body.dark .contact__item {
   background: #162032;
 }
 
-body.dark .contact-icon,
-body.dark .project-links .project-link {
-  /* already uses CSS vars */
-}
+
 
 body.dark .contact-icon {
   filter: brightness(0) invert(0.8);
