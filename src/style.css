@@ -4,7 +4,7 @@
   --accent: #2563eb;
   --accent-dark: #1d4ed8;
   --accent-tint: rgba(37, 99, 235, 0.08);
-  --text: #1e293b;
+  --text: #101114;
   --text-muted: #64748b;
   --bg: #f8fafc;
   --card-bg: #ffffff;
@@ -917,6 +917,7 @@ footer {
   flex-shrink: 0;
 }
 
+
 .theme-toggle:hover {
   background: rgba(37, 99, 235, 0.15);
   transform: scale(1.1);
@@ -927,7 +928,7 @@ body.dark {
   --bg: #0f172a;
   --card-bg: #1e293b;
   --text: #f1f5f9;
-  --text-muted: #94a3b8;
+  --text-muted: #fff;
   --border: rgba(148, 163, 184, 0.12);
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.5);
